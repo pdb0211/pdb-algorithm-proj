@@ -33,12 +33,3 @@ python3 src/benchmark.py
 # 2) 결과 비교 그래프 및 탐색 영역 시각화 이미지 생성 (results/figures/ 내 저장)
 python3 src/plot_metrics.py
 python3 src/visualize_search.py
-
-#### ③ GitHub 원격 저장소에 커밋 및 푸시
-Codespaces 터미널에서 아래 명령어를 입력해 로컬 작업물을 GitHub `main` 브랜치로 올립니다.
-
-```bash
-git status
-git add .
-git commit -m "Add shortest path benchmark code, results, and README"
-git push origin main
